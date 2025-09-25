@@ -12,11 +12,19 @@
     "web-vitals": "^4.2.4"
   },
   "scripts": {
+    "dev": "next dev",
+  "build": "next build",
+  "start": "next start",
     "start": "react-scripts start",
     "build": "react-scripts build",
     "test": "react-scripts test",
     "eject": "react-scripts eject"
   },
+  "dependencies": {
+  "next": "latest",
+  "react": "latest",
+  "react-dom": "latest"
+ },
   "eslintConfig": {
     "extends": [
       "react-app",
